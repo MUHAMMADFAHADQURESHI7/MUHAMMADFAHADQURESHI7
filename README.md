@@ -13,7 +13,7 @@
 - Building small projects as I learn — more coming soon!
 
 ## Let's connect
-- LinkedIn: [Muhammad Fahad Qureshi](https://www.linkedin.com/in/muhammad-fahad-qureshi)
+- LinkedIn: [Muhammad Fahad Qureshi](https://www.linkedin.com/in/muhammad-fahad-8a6170412?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 - Email: oneorangejuce@gmail.com
 
 *Open to internship opportunities in Software Engineering.*
