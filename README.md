@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Muhammad Fahad Qureshi 👋
 
-<!--
-**MUHAMMADFAHADQURESHI7/MUHAMMADFAHADQURESHI7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Software Engineering student at Iqra University, Islamabad (Class of 2028)
+💻 Currently learning **C++** and core programming fundamentals
+🌱 Exploring different areas of software engineering to find my path
+⚽ Football enthusiast | 🎨 Painter in my free time
 
-Here are some ideas to get you started:
+## What I'm working on
+- Practicing C++ through daily coding exercises → [cpp-learning](https://github.com/MUHAMMADFAHADQURESHI7/cpp-learning)
+- Building small projects as I learn — more coming soon!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Let's connect
+- LinkedIn: [Muhammad Fahad Qureshi](https://www.linkedin.com/in/muhammad-fahad-qureshi)
+- Email: oneorangejuce@gmail.com
+
+*Open to internship opportunities in Software Engineering.*
