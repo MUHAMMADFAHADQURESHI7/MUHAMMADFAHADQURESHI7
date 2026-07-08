@@ -1,8 +1,11 @@
 # Hi, I'm Muhammad Fahad Qureshi 👋
 
 🎓 Software Engineering student at Iqra University, Islamabad (Class of 2028)
+
 💻 Currently learning **C++** and core programming fundamentals
+
 🌱 Exploring different areas of software engineering to find my path
+
 ⚽ Football enthusiast | 🎨 Painter in my free time
 
 ## What I'm working on
